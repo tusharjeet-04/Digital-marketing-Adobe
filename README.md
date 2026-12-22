@@ -16,15 +16,15 @@ Students and young professionals aged 18–35 in urban India.
 - LinkedIn: workplace sustainability storytelling and potential corporate-gifting enquiries.
 - Landing page: responsive campaign concept page.
 
-## Repository map
-- `brand/` — logo and brand identity
-- `strategy/` — campaign strategy
-- `creatives/` — sample campaign visual
+## Repository contents
+- `brand/` — logo and brand identity guidelines
+- `strategy/` — full campaign strategy
+- `creatives/` — campaign visual asset is included in the project download package
 - `ads/` — sample ad copy and keyword plan
 - `planning/` — 30-day calendar, budget and KPI tracker
 - `website/` — responsive landing-page mock-up
-- `report/` — final project report (PDF/DOCX in the downloadable project package)
-- `presentation/` — presentation deck (PPTX in the downloadable project package)
+
+The final presentation deck (PPTX) and detailed report (PDF/DOCX), along with the campaign visual, are included in the complete project ZIP package supplied separately.
 
 ## Important academic note
 EcoSip, its product range, pricing, budget and KPI targets are illustrative assumptions. No live ads, sales, customer testimonials or environmental impact results are claimed. The landing page is a static demo; its CTA does not store submissions. Verify product specifications and legal claims before any real launch.
