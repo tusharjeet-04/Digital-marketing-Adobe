@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="900" height="300" rx="28" fill="#F4F0E5"/>
+<g transform="translate(65 55)" fill="none" stroke="#315B43" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M55 125 C15 75 50 20 115 12 C112 70 92 105 55 125Z" fill="#9DBA9B"/>
+<path d="M54 124 C75 91 90 66 112 29"/>
+</g>
+<text x="205" y="165" font-family="Georgia,serif" font-size="112" fill="#315B43">EcoSip</text>
+<text x="210" y="220" font-family="Arial,sans-serif" font-size="30" letter-spacing="4" fill="#6B796B">DRINK SMART. LIVE GREEN.</text>
+</svg>
